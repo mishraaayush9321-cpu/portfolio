@@ -1,0 +1,5 @@
+# Environment & IDE
+.vscode/
+.idea/
+*.log
+scratch/
